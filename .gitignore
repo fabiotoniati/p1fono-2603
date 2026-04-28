@@ -1,0 +1,11 @@
+# Ide/Editor
+.vscode/
+.idea/
+.agents/
+
+# Sistema
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
